@@ -1,0 +1,65 @@
+{
+  "stats": {
+    "totalTeams": 8,
+    "activeStudents": 32,
+    "totalCommits": 1245,
+    "teamsAtRisk": 2
+  },
+  "activityData": [
+    { "name": "Week 1", "commits": 120, "prs": 5 },
+    { "name": "Week 2", "commits": 150, "prs": 12 },
+    { "name": "Week 3", "commits": 80, "prs": 4 },
+    { "name": "Week 4", "commits": 200, "prs": 25 },
+    { "name": "Week 5", "commits": 280, "prs": 30 },
+    { "name": "Week 6", "commits": 190, "prs": 15 }
+  ],
+  "teams": [
+    {
+      "id": "t-001",
+      "name": "Team Alpha",
+      "project": "AI Traffic System",
+      "repoUrl": "github.com/alpha/traffic-ai",
+      "health": 92,
+      "lastCommit": "2 hours ago",
+      "topContributor": "Alice M.",
+      "status": "Healthy",
+      "insight": "Consistent progress. Alice is leading backend dev.",
+      "contributions": [
+        { "name": "Alice", "value": 450 },
+        { "name": "Bob", "value": 300 },
+        { "name": "Charlie", "value": 150 },
+        { "name": "Dave", "value": 50 }
+      ],
+      "weeklyActivity": [
+        { "day": "Mon", "commits": 12 },
+        { "day": "Tue", "commits": 18 },
+        { "day": "Wed", "commits": 5 },
+        { "day": "Thu", "commits": 22 },
+        { "day": "Fri", "commits": 30 }
+      ]
+    },
+    {
+      "id": "t-002",
+      "name": "Team Beta",
+      "project": "E-Commerce App",
+      "repoUrl": "github.com/beta/shop-app",
+      "health": 45,
+      "status": "At Risk",
+      "lastCommit": "5 days ago",
+      "topContributor": "Bob R.",
+      "insight": "High inactivity. 3 members haven't pushed code.",
+      "contributions": [
+        { "name": "Bob", "value": 120 },
+        { "name": "Sarah", "value": 10 },
+        { "name": "Mike", "value": 5 }
+      ],
+      "weeklyActivity": [
+        { "day": "Mon", "commits": 2 },
+        { "day": "Tue", "commits": 5 },
+        { "day": "Wed", "commits": 0 },
+        { "day": "Thu", "commits": 0 },
+        { "day": "Fri", "commits": 1 }
+      ]
+    }
+  ]
+}
